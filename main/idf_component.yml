@@ -1,0 +1,21 @@
+## IDF Component Manager Manifest File
+dependencies:
+  idf:
+    version: ">=5.0"
+
+  # TensorFlow Lite Micro — native IDF component (Apache 2.0)
+  espressif/esp-tflite-micro:
+    version: ">=1.3.4"
+
+  # microWakeWord spectrogram frontend — git dependency, main branch
+  # (v1.2.0 tag CMakeLists.txt references files not in the tarball; main has the fix)
+  espmicrospeechfeatures:
+    git: "https://github.com/esphome-libs/esp-micro-speech-features.git"
+
+  # Echo cancelling (Espressif)
+  espressif/esp-sr:
+    version: "^2.6.2"
+
+  # WS2812/SK6812 RMT LED strip driver (Apache 2.0)
+  espressif/led_strip:
+    version: ">=3.0.3"

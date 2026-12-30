@@ -1,0 +1,12 @@
+# Private settings
+main/secrets.h
+
+# Build output, and libraries the component manager downloads
+.pio
+managed_components/
+sdkconfig.*
+!sdkconfig.defaults
+
+# Editor files and spare model copies
+.vscode/
+/model/
